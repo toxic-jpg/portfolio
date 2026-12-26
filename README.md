@@ -15,7 +15,7 @@ python -m http.server 8000
 
 ## Deploy to GitHub Pages
 
-1. Push `index.html`, `styles.css`, and all subfolder projects to a GitHub repo
+1. Push the static site files to GitHub. The homepage uses `portfolio.css`, and several project demos share `styles.css`.
 2. Go to repo **Settings → Pages → Source** and select `main` branch
 3. Your portfolio will be live at `https://yourusername.github.io/repo-name/`
 
@@ -27,11 +27,11 @@ python -m http.server 8000
 
 ## Sections
 
-- **Hero** — Tagline + tech stack pills
+- **Hero** — Name, developer profile, and a link to selected work
 - **About** — Background + focus areas
-- **Projects** — 8 project cards with live demos
+- **Projects** — Five selected projects with links to their GitHub repositories
 - **Skills** — Languages, frameworks, tools
-- **Contact** — Email + GitHub CTA
+- **Contact** — Email link and freelance pricing
 
 ## Project Demos Included
 
@@ -49,7 +49,7 @@ All demos are real, working subfolders in this repo:
 ## Tech Stack
 
 - Pure HTML5 + CSS3 (no frameworks)
-- Google Fonts: Inter + Space Grotesk
-- Vanilla JS for mobile nav only
+- Google Fonts: Inter + JetBrains Mono, with system fallbacks
+- Native links for in-page navigation, with no JavaScript required
 - Responsive (mobile-first breakpoints)
 - Accessibility: skip link, ARIA labels, keyboard navigation, reduced motion support
